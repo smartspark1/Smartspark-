@@ -856,54 +856,87 @@ footer li { margin-bottom: 13px; color: #B6C1CB; font-size: 13px; }
   </div>
 
   <div class="category-grid">
-    <a href="#products" class="category-card">
-      <div class="category-icon">🎧</div>
-      <h3>স্মার্ট গ্যাজেট</h3>
-      <p>নতুন ও আধুনিক সব গ্যাজেট কালেকশন</p>
-    </a>
-    <a href="#products" class="category-card">
-      <div class="category-icon">📱</div>
-      <h3>মোবাইল অ্যাক্সেসরিজ</h3>
-      <p>আপনার ফোনের দরকারি সব অ্যাক্সেসরিজ</p>
-    </a>
-    <a href="#smart-home-product" class="category-card" onclick="highlightProduct('smart-home-product')">
-  <div class="category-icon">🏠</div>
-  <h3>স্মার্ট হোম</h3>
-  <p>ঘরকে আরও স্মার্ট ও আরামদায়ক করুন</p>
-
-    <a href="#products" class="category-card">
-      <div class="category-icon">⌨️</div>
-      <h3>কম্পিউটার অ্যাক্সেসরিজ</h3>
-      <p>কাজের ডেস্ক আরও গুছিয়ে নিন</p>
-    </a>
-    <a href="#products" class="category-card">
-      <div class="category-icon">🔊</div>
-      <h3>ইলেকট্রনিক্স</h3>
-      <p>প্রতিদিনের কাজের দারুণ সব ডিভাইস</p>
-    </a>
-    <a href="#products" class="category-card">
-      <div class="category-icon">⚡</div>
-      <h3>টেক এসেন্সিয়ালস</h3>
-      <p>নিত্যদিনের প্রয়োজনীয় টেক পণ্য</p>
-    </a>
-  </div>
+      <a href="#products" class="category-card" onclick="openCategory(event, 'smart-gadgets', 'স্মার্ট গ্যাজেট')">
+        <div class="category-icon">🎧</div>
+        <h3>স্মার্ট গ্যাজেট</h3>
+        <p>নতুন ও আধুনিক সব গ্যাজেট কালেকশন</p>
+      </a>
+      <a href="#products" class="category-card" onclick="openCategory(event, 'mobile-accessories', 'মোবাইল অ্যাক্সেসরিজ')">
+        <div class="category-icon">📱</div>
+        <h3>মোবাইল অ্যাক্সেসরিজ</h3>
+        <p>আপনার ফোনের দরকারি সব অ্যাক্সেসরিজ</p>
+      </a>
+      <a href="#products" class="category-card" onclick="openCategory(event, 'smart-home', 'স্মার্ট হোম')">
+        <div class="category-icon">🏠</div>
+        <h3>স্মার্ট হোম</h3>
+        <p>ঘরকে আরও স্মার্ট ও আরামদায়ক করুন</p>
+      </a>
+      <a href="#products" class="category-card" onclick="openCategory(event, 'powerbank', 'পাওয়ার ব্যাংক ')">
+        <div class="category-icon">💻</div>
+        <h3> পাওয়ার ব্যাংক </h3>
+        <p> high power powerbank</p>
+      </a>
+      <a href="#products" class="category-card" onclick="openCategory(event, 'electronics', 'ইলেকট্রনিক্স')">
+        <div class="category-icon">🔌</div>
+        <h3>ইলেকট্রনিক্স</h3>
+        <p>প্রতিদিনের কাজের দারুণ সব ডিভাইস</p>
+      </a>
+      <a href="#products" class="category-card" onclick="openCategory(event, 'tech-essentials', 'টেক এসেন্সিয়ালস')">
+        <div class="category-icon">⚡</div>
+        <h3>টেক এসেন্সিয়ালস</h3>
+        <p>নিত্যদিনের প্রয়োজনীয় টেক পণ্য</p>
+      </a>
+    </div>
 </section>
 
 <!-- PRODUCTS -->
-<section class="products" id="products">
+<section id="products" class="products">
   <div class="products-inner">
     <div class="section-heading">
       <div>
         <small>আমাদের সেরা বাছাই</small>
         <h2>জনপ্রিয় প্রোডাক্টসমূহ</h2>
       </div>
-      <a href="#products">সব দেখুন →</a>
+  <a href="#products" onclick="openCategory(event, 'all', 'জনপ্রিয় প্রোডাক্টসমূহ')">সব দেখুন →</a>
     </div>
 
     <div class="product-grid">
-      <article class="product-card" data-price="560" data-full-desc="🔦 Rechargeable Laser Pointer Light 303 – Long Range Flashlight
+ 
+<article class="product-card" data-category="smart-gadgets" data-price="1499" data-full-desc="🖨️Mini Portable Thermal Printer 🖨️✨ মিনি পোর্টেবল থার্মাল প্রিন্টার
 
-  
+এই পোর্টেবল থার্মাল প্রিন্টারটি একটি আধুনিক প্রযুক্তি সম্পন্ন ডিভাইস যা সহজে যেকোনো সময়, যেকোনো স্থানে প্রিন্ট করার সুবিধা দেয়।
+
+🔵মূল বৈশিষ্ট্যসমূহ:🔹 ইঙ্কবিহীন থার্মাল প্রিন্টিং:এই প্রিন্টারে থার্মাল প্রযুক্তি ব্যবহার করা হয়েছে, ফলে আলাদা করে কোনো কালি বা কার্টিজের প্রয়োজন হয় না। এটি খরচ সাশ্রয়ী এবং ব্যবহারেও সুবিধাজনক।
+
+🔹 পোর্টেবল ও ওয়্যারলেস:ছোট ও হালকা ডিজাইনের এই প্রিন্টারটি সহজে বহনযোগ্য। ব্লুটুথের মাধ্যমে Android ও iOS ডিভাইসে সংযোগ করে আপনি ওয়্যারলেসভাবে প্রিন্ট করতে পারবেন।
+
+🔹 বহুমুখী ব্যবহার:ছবি, লেবেল, নোট, স্টিকার, মেসেজ, টু-ডু লিস্ট, রেকর্ড ও QR কোডসহ বিভিন্ন ধরনের কনটেন্ট প্রিন্ট করার জন্য উপযুক্ত।
+
+🔹 উচ্চ রেজোলিউশনের প্রিন্টিং:এই প্রিন্টারটি উচ্চ রেজোলিউশনে (যেমন 300 DPI বা 360 x 360 DPI পর্যন্ত) প্রিন্ট করতে পারে, যা স্পষ্ট ও বিস্তারিত প্রিন্ট নিশ্চিত করে।
+
+🔹 রিচার্জেবল ব্যাটারি:অধিকাংশ মডেলে ইন-বিল্ট রিচার্জেবল ব্যাটারি থাকে, যা বিদ্যুৎ সংযোগ ছাড়াও যেকোনো জায়গায় প্রিন্ট করার সুবিধা দেয়।
+
+🔵 এই প্রিন্টারটি শিক্ষার্থী, অফিস ব্যবহারকারী বা সৃজনশীল কাজে নিয়োজিত সবার জন্য একটি কার্যকর ও স্মার্ট সমাধান।" data-images="https://reselldeal.com/uploads/products/30ffcbbc-12f8-40fd-b7ac-491fbef5136c.webp|https://reselldeal.com/uploads/products/9d93d04c-62a9-4c1d-8c90-2c883148866d.webp|https://reselldeal.com/uploads/products/90715ed7-1c50-457c-9e4b-fdb16d3982a5.webp|https://reselldeal.com/uploads/products/031de2b1-2b81-4195-acc8-45ca5fde86e0.webp|https://reselldeal.com/uploads/products/a3389120-3983-4327-b7f2-9aadd0093d2b.webp">
+        <div class="product-image">
+          <span class="product-label">হট ডিল</span>
+          <img src="https://reselldeal.com/uploads/products/71b716e8-995f-4e41-bfc6-0231435adf7e.jpg" alt="printer">
+        </div>
+        <div class="product-info">
+          <h3> Mini Portable Thermal Printer</h3>
+          <p>✨ মিনি পোর্টেবল থার্মাল প্রিন্টার
+এই পোর্টেবল থার্মাল প্রিন্টারটি একটি আধুনিক প্রযুক্তি সম্পন্ন ডিভাইস যা সহজে যেকোনো সময়, যেকোনো স্থানে প্রিন্ট করার সুবিধা দেয়। </p>
+          <div class="price">৳১৪৯৯</div>
+          <div class="product-actions">
+            <button type="button" onclick="showProductDetails('Mini Portable Thermal Printer')">বিস্তারিত দেখুন</button>
+            <button type="button" onclick="addToCart('Mini Portable Thermal Printer', 1499)">কার্টে যোগ করুন</button>
+            <button type="button" onclick="buyNow('Mini Portable Thermal Printer', 1499)">এখনই কিনুন</button>
+          </div>
+        </div>
+      </article>   
+   
+   
+ <article class="product-card" data-category="smart-gadgets" data-price="560" data-full-desc="🔦 Rechargeable Laser Pointer Light 303 – Long Range Flashlight
+
 
     জরুরি প্রয়োজনে ও অন্ধকারে চলাচলের জন্য ব্যবহার করুন Rechargeable Laser Pointer Light 303। এতে রয়েছে LED Light, Adjustable Beam, USB Charging এবং Rechargeable Battery সুবিধা। মজবুত Aluminum Alloy Body ও Handheld Design-এর কারণে বহন ও ব্যবহার করা সহজ।
   
@@ -1051,7 +1084,43 @@ footer li { margin-bottom: 13px; color: #B6C1CB; font-size: 13px; }
           </div>
         </div>
       </article>
-<article class="product-card" data-price="790" data-full-desc="Digital Quran Speaker with Remote Control and Night Light | রিমোট কন্ট্রোল ও নাইট লাইটসহ ডিজিটাল কুরআন স্পিকারঘরের পরিবেশকে আরও সুন্দর ও ইসলামিক আবহে সাজাতে নিয়ে আসুন আকর্ষণীয় মিহরাব ডিজাইনের Digital Quran Speaker। 🕌✨
+      
+  <article class="product-card" data-category="powerbank" data-price="1299" data-full-desc="Brand: Baseus20000 mAh capacityPD 3.0 + QC 3.0 Two-way Quick ChargeLED digital display screen22.5W high power output for Huawei SCP18W PD charging for iPhonesThree inputs / Three outputs support simultaneous multi-device charging.Stylish alloy plated shell with a metallic luster finishThe Baseus Power Bank Adaman 22.5w 20000Mah Digital Display Quick Charge Power is a reliable and efficient power bank that can charge your devices quickly and safely. It has a digital display that shows you the remaining power and the charging status of your devices, so you can always keep track of your power usage. The quick charge feature allows you to charge your devices faster, so you can get back to using them sooner. The power bank also has a built-in overcharge protection system that keeps your devices safe from overcharging." data-images="https://reselldeal.com/uploads/products/d132e50c-b6a9-4416-be39-829792c8513f.webp|https://reselldeal.com/uploads/products/7012e171-bd7c-4d36-8bc3-02c86396732f.webp">
+        <div class="product-image">
+          <span class="product-label">হট ডিল</span>
+          <img src="https://reselldeal.com/uploads/products/63fadd3d-a4ca-4bad-ae40-a81bbe9b1655.webp" alt="powerbank">
+        </div>
+        <div class="product-info">
+          <h3>Baseus Power Bank Adaman 22.5w 20000Mah PPAD000101 Metal Digital Display </h3>
+          <p>Baseus Power Bank Adaman 22.5w 20000Mah PPAD000101 Metal Digital Display </p>
+          <div class="price">৳২২৯৯</div>
+          <div class="product-actions">
+            <button type="button" onclick="showProductDetails('Baseus Power Bank Adaman 22.5w 20000Mah PPAD000101 Metal Digital Display')">বিস্তারিত দেখুন</button>
+            <button type="button" onclick="addToCart('Baseus Power Bank Adaman 22.5w 20000Mah PPAD000101 Metal Digital Display', 2299)">কার্টে যোগ করুন</button>
+            <button type="button" onclick="buyNow('Baseus Power Bank Adaman 22.5w 20000Mah PPAD000101 Metal Digital Display', 2299)">এখনই কিনুন</button>
+          </div>
+        </div>
+      </article>    
+      
+      
+      <article class="product-card" data-category="powerbank" data-price="1299" data-full-desc="একাধিক ডিভাইস চার্জ করার জন্য বড় ২০,০০০mAh ব্যাটারি ক্ষমতাদ্রুত পাওয়ার ডেলিভারির জন্য ১৮W ফাস্ট চার্জিং সাপোর্টঅন্তর্নির্মিত USB, Type-C, Lightning, এবং Micro USB চার্জিং ক্যাবলএকই সাথে একাধিক ডিভাইস চার্জ করুনঅবশিষ্ট পাওয়ার নিরীক্ষণের জন্য LED ব্যাটারি ইন্ডিকেটরজরুরি অবস্থা এবং বাইরে ব্যবহারের জন্য অন্তর্নির্মিত LED টর্চ লাইটনির্ভরযোগ্য পারফরম্যান্সের জন্য উচ্চ-মানের লিথিয়াম-আয়ন ব্যাটারিছোট এবং ভ্রমণ-বান্ধব ডিজাইনওভারচার্জিং এবং শর্ট সার্কিটের বিরুদ্ধে উন্নত সুরক্ষা ব্যবস্থাস্মার্টফোন, ট্যাবলেট, ইয়ারবাড, স্মার্টওয়াচ এবং আরও অনেক কিছুর সাথে সামঞ্জস্যপূর্ণ" data-images="https://reselldeal.com/uploads/products/6bac5006-c678-4b29-b885-1058545e3abd.jpg|https://reselldeal.com/uploads/products/024f1ffd-15e7-43c2-85a3-2f71641109b3.jpg|https://reselldeal.com/uploads/products/81c76f7f-9b6d-495f-8e67-bc320b099cdf.webp|https://reselldeal.com/uploads/products/024f1ffd-15e7-43c2-85a3-2f71641109b3.jpg">
+        <div class="product-image">
+          <span class="product-label">হট ডিল</span>
+          <img src="https://reselldeal.com/uploads/products/e5d079bb-aabb-4e4a-b484-4ec984e472f5.webp" alt="powerbank">
+        </div>
+        <div class="product-info">
+          <h3>Ven-Dens VD-PB059 20000mAh 18W Power Bank </h3>
+          <p>Ven-Dens VD-PB059 20000mAh 18W Power Bank </p>
+          <div class="price">৳১২৯৯</div>
+          <div class="product-actions">
+            <button type="button" onclick="showProductDetails('Ven-Dens VD-PB059 20000mAh 18W Power Bank')">বিস্তারিত দেখুন</button>
+            <button type="button" onclick="addToCart('Ven-Dens VD-PB059 20000mAh 18W Power Bank', 1299)">কার্টে যোগ করুন</button>
+            <button type="button" onclick="buyNow('Ven-Dens VD-PB059 20000mAh 18W Power Bank', 1299)">এখনই কিনুন</button>
+          </div>
+        </div>
+      </article>
+      
+<article class="product-card" data-category="smart-gadgets" data-price="790" data-full-desc="Digital Quran Speaker with Remote Control and Night Light | রিমোট কন্ট্রোল ও নাইট লাইটসহ ডিজিটাল কুরআন স্পিকারঘরের পরিবেশকে আরও সুন্দর ও ইসলামিক আবহে সাজাতে নিয়ে আসুন আকর্ষণীয় মিহরাব ডিজাইনের Digital Quran Speaker। 🕌✨
 
 এই ডিজিটাল কুরআন প্লেয়ারের মাধ্যমে রিমোট কন্ট্রোল অথবা বিল্ট-ইন বাটন ব্যবহার করে সহজেই পবিত্র কুরআনের তিলাওয়াত শুনতে পারবেন। পাশাপাশি এর সফট লাইট ঘরে তৈরি করবে স্নিগ্ধ ও প্রশান্তিময় পরিবেশ। এটি একই সঙ্গে কুরআন শোনার স্পিকার এবং সুন্দর একটি নাইট ল্যাম্প হিসেবেও ব্যবহার করা যায়।
 
@@ -1132,7 +1201,7 @@ footer li { margin-bottom: 13px; color: #B6C1CB; font-size: 13px; }
           </div>
         </div>
       </article>
-<article class="product-card" data-price="১৬০০" data-full-desc="🔥𝗠𝗶𝗻𝗶 𝗛𝗗 𝗩𝗶𝗱𝗲𝗼 𝗖𝗮𝗺𝗲𝗿𝗮 𝗙𝗼𝗿 𝗞𝗶𝗱𝘀🔥
+<article class="product-card" data-category="smart-gadgets" data-price="১৬০০" data-full-desc="🔥𝗠𝗶𝗻𝗶 𝗛𝗗 𝗩𝗶𝗱𝗲𝗼 𝗖𝗮𝗺𝗲𝗿𝗮 𝗙𝗼𝗿 𝗞𝗶𝗱𝘀🔥
 ফিচার সমূহ:✅Take Photos✅Record Videos✅1080P Camera✅2.0-inch IPS Screen✅Built In Photo Frames✅Support 32G Card✅Rechargeable Battery✅Compact & Cute Design✅Easy To Carry✅Food Grade Material✅Comfortable Hand Feelingযা যা ভিতরে থাকবে✅1 x Camera✅1 x USB Charging Cable✅1 x User Manual" data-images="https://images.reselldeal.com/products/d6765f2e-79a5-46c8-a1c5-f73e66cacb73.jpg|https://images.reselldeal.com/products/555f0742-61e3-4848-93e5-043952da126a.jpg|https://images.reselldeal.com/products/77aadf89-4c03-4bb0-afb2-43592f9420da.jpg|https://images.reselldeal.com/products/70ba9973-3b40-4321-b041-33bd7a6593dd.jpg|https://images.reselldeal.com/products/93076ca1-9a2c-4abd-8aba-f26bf593c997.jpg">
   <div class="product-image">
     <span class="product-label">নতুন</span>
@@ -1770,6 +1839,32 @@ function highlightProduct(id) {
     target.classList.remove("product-highlight");
   }, 2000);
 }
+
+window.openCategory = function (e, category, labelText) {
+  if (e) e.preventDefault();
+
+  const cards = document.querySelectorAll("#products .product-card");
+  const target = (category || "all").trim().toLowerCase();
+  let count = 0;
+
+  cards.forEach((card) => {
+    const cat = (card.getAttribute("data-category") || "").trim().toLowerCase();
+    const show = target === "all" || target === "" || cat === target;
+    card.style.display = show ? "" : "none";
+    if (show) count++;
+  });
+
+  const heading = document.querySelector("#products .section-heading h2");
+  if (heading && labelText) {
+    heading.textContent = `${labelText} (${count})`;
+  }
+
+  const section = document.getElementById("products");
+  if (section) {
+    section.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+};
+
 </script>
 </body>
 </html>
